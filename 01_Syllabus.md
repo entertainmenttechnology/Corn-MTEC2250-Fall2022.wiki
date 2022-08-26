@@ -120,7 +120,7 @@ counseling and referrals that address obstacles to success. The Center is curren
 ### COURSE SCHEDULE / CALENDAR
 The topics and schedule are subject to change as needed. Assignment details and requirements are announced in class and posted to our GitHub Wiki each week.
 
-**WEEK 1: F 08/27**  
+**WEEK 1: F 08/26**  
 TOPIC
 * Introductions  
 * Why are products designed the way they are?  
