@@ -19,7 +19,9 @@ Refer to the [3D printing](https://github.com/entertainmenttechnology/Corn-MTEC2
 * 12/16 - Final Presentations
 
 ### **Project Proposal:**  
-Produce 5 sketches of different ideas for this project. Similar to the midterm process but spend a bit more time flushing out the concepts. Why do you want to design this object? What could they look like? What are the components you need to design? Does your design interface with something you already own? If so, include a photo of that object. Do your research - what mechanisms or components do you not know how to design? Can you find inspiration or similar features online? If so, please include them in your proposal.  
+Produce 5 sketches of different ideas for this project. Similar to the midterm process but spend a bit more time flushing out the concepts. 
+
+Choose your favorite idea and create an inspiration board for the concept. This is like a collage of various images and thoughs on a 8.5x11 sheet of paper. You can make one physically by printing and cutting out images, or combine them using a tool like Photoshop or Google Slides. Why do you want to design this object? What could they look like? What are the components you need to design? Does your design interface with something you already own? If so, include a photo of that object. Do your research - what mechanisms or components do you not know how to design? Can you find inspiration or similar features online? If so, please include them in your proposal.  
 
 Send your proposal to me as a DM, and **be sure to put a note on the sketch you want to produce for your final project.**
 
